@@ -1,0 +1,37 @@
+[
+  {
+    "objectID": "hello.html",
+    "href": "hello.html",
+    "title": "hello",
+    "section": "",
+    "text": "The mtcars dataset contains specifications and performance measurements for 32 different car models. The dataset includes variables such as miles per gallon (mpg), weight (wt), and the number of cylinders (cyl).\n\n\nThe plot below shows the relationship between car weight (wt) and miles per gallon (mpg), colored by the number of cylinders in the engine."
+  },
+  {
+    "objectID": "hello.html#meet-the-plot",
+    "href": "hello.html#meet-the-plot",
+    "title": "hello",
+    "section": "",
+    "text": "The plot below shows the relationship between car weight (wt) and miles per gallon (mpg), colored by the number of cylinders in the engine."
+  },
+  {
+    "objectID": "about.html#degrees",
+    "href": "about.html#degrees",
+    "title": "Tanmay Sahasrabudhe",
+    "section": "Degrees",
+    "text": "Degrees\n\nM.S. in Data Analytics, George Mason University, Fairfax, Virginia (In Progress)\n\nB.Tech. in Computer Engineering, NMIMS STME, India"
+  },
+  {
+    "objectID": "about.html#research-professional-interests",
+    "href": "about.html#research-professional-interests",
+    "title": "Tanmay Sahasrabudhe",
+    "section": "Research & Professional Interests",
+    "text": "Research & Professional Interests\n\nMachine Learning & Deep Learning\n\nData Visualization & Statistical Computing\n\nCloud Platforms & Big Data Analytics\n\nNetworking & Cybersecurity"
+  },
+  {
+    "objectID": "about.html#contact",
+    "href": "about.html#contact",
+    "title": "Tanmay Sahasrabudhe",
+    "section": "Contact",
+    "text": "Contact\n\n[tsahasra@gmu.edu]\n\nLinkedIn Profile\n\n️ GitHub Profile"
+  }
+]
